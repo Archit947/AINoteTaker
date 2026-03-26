@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+recordings/
+*.mp4
+*.webm
+*.mp3
+*.wav
+.DS_Store
